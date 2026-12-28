@@ -1,0 +1,2 @@
+Policy Renewal Feature
+Renewal period: 30 days before expiry
