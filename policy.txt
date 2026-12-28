@@ -1,0 +1,3 @@
+Policy ID: P101
+Policy Type: Health Insurance
+Premium: 5000
